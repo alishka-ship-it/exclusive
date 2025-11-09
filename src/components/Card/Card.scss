@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.card {
+    width: 270px;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 20px;
+
+    .cardImg {
+        width: 270px;
+        height: 250px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        position: relative;
+
+        img {
+            width: 172px;
+            height: 152px;
+        }
+
+
+        .cardBtn {
+            width: 270px;
+            height: 41px;
+            border-radius: 0px 0px 4px 4px;
+            border: none;
+            color: white;
+            background-color: black;
+            position: absolute;
+            bottom: 0;
+            display: none;
+        }
+
+        &:hover .cardBtn {
+            display: block;
+        }
+
+        .cardBtn:hover {
+            visibility: visible;
+        }
+
+        .discount {
+            color: rgba(250, 250, 250, 1);
+            font-family: Poppins;
+            font-size: 12px;
+            font-weight: 400;
+            line-height: 18px;
+            letter-spacing: 0%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            top: 12px;
+            left: 12px;
+
+            width: 55px;
+            height: 26px;
+            border-radius: 4px;
+            background-color: rgba(219, 68, 68, 1);
+        }
+
+        .icons {
+            .heart{
+                font-size: 30px;
+                position: absolute;
+                top: 10px;
+                right: 10px;
+            }
+
+            .eye{
+                font-size: 30px;
+                position: absolute;
+                top: 40px;
+                right: 10px;
+            }
+        }
+    }
+
+    .cardTxt {
+        h1 {
+            font-family: Poppins;
+            font-size: 16px;
+            font-weight: 500;
+        }
+
+        .prices {
+            display: flex;
+            gap: 10px;
+
+            .newPrice {
+                color: rgba(219, 68, 68, 1);
+                font-family: Poppins;
+                font-size: 16px;
+                font-weight: 500;
+                line-height: 24px;
+            }
+
+            .oldPrice {
+                color: grey;
+                font-family: Poppins;
+                font-size: 16px;
+                font-weight: 500;
+                line-height: 24px;
+                text-decoration: line-through;
+            }
+        }
+
+        .rate {
+            color: darkgoldenrod;
+        }
+    }
+
+}

@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* ------------------------------------------SIGNUP--------------------------------------- */
+
+.shop {
+    width: 805px;
+    height: 781px;
+}
+
+.signupBody {
+    margin-top: 60px;
+    width: 1305px;
+    height: 781px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.signupInput {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.signupInput input {
+    color: grey;
+    border: none;
+    flex-direction: column;
+    border-bottom: 1.5px solid lightgray;
+    font-family: Poppins;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+.signupTxt {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.signupTxt h1 {
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 30px;
+}
+
+.signupTxt h2 {
+    font-family: Poppins;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+.signupBtn {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 371px;
+    height: 188px;
+}
+
+.signupBtn a {
+    text-decoration: none;
+    color: rgba(219, 68, 68, 1);
+}
+
+.create {
+    font-family: Poppins;
+    font-size: 16px;
+    font-weight: 500;
+    width: 371px;
+    height: 56px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+    border: none;
+    color: white;
+    background: rgba(219, 68, 68, 1);
+}
+
+.google {
+    width: 371px;
+    height: 56px;
+    box-sizing: border-box;
+    background-color: white;
+    border: 1px solid lightgray;
+    border-radius: 4px;
+}
+
+/* ---------------------------------------SIGN IN-------------------------------------------------------- */
+
+.signinBody {
+    margin-top: 60px;
+    width: 1305px;
+    height: 781px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.signinInput {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.signinInput input {
+    color: grey;
+    border: none;
+    flex-direction: column;
+    border-bottom: 1.5px solid lightgray;
+    font-family: Poppins;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+.signinTxt {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.signinTxt h1 {
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 30px;
+}
+
+.signinTxt h2 {
+    font-family: Poppins;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+.signinBtn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.signinBtn button {
+    width: 143px;
+    height: 56px;
+    border-radius: 4px;
+    border: none;
+    color: white;
+    background: rgba(219, 68, 68, 1);
+}
+
+.signinBtn a {
+    text-decoration: none;
+    color: rgba(219, 68, 68, 1);
+}

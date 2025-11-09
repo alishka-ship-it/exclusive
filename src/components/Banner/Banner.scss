@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.banner {
+    width: 1170px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+
+    .line {
+        width: 384px;
+        height: 0;
+        transform: rotate(90.00deg);
+        margin-top: 150px;
+    }
+
+    .bannerTxt {
+        width: 217px;
+
+        ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            height: 310px;
+            width: 360px;
+            overflow-y: scroll;
+
+            li {
+                font-family: Poppins;
+                font-size: 15px;
+                font-weight: 400;
+            }
+        }
+    }
+
+    .bannerCarousel {
+        width: 892px;
+        height: 344px;
+        margin-top: 40px;
+
+
+        img {
+            width: 100%;
+            height: 100%;
+        }
+    }
+}
