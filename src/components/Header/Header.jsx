@@ -15,16 +15,20 @@ function Header() {
       <div className='header'>
         <h1 className='logo'><Link to={""}>Exclusive</Link></h1>
         <div className='menu'>
-          <li><Link to={""}>Home</Link></li>
-          <li><Link to={"contact"}>Contact</Link></li>
-          <li><Link to={"about"}>About</Link></li>
-          <li><Link to={"signup"}>Sign Up</Link></li>
+          <li><Link to={"/"}>Home</Link></li>
+          <li><Link to={"/contact"}>Contact</Link></li>
+          <li><Link to={"/about"}>About</Link></li>
+          <li><Link to={"/signup"}>Sign Up</Link></li>
         </div>
         <div className='header-right'>
           <input type="text" placeholder='What are you looking for?' />
           <CiSearch className='lupa' />
-          <CiHeart className='heart' />
-          <CiShoppingCart className='cart' />
+          <Link to={"/wishes"}>
+            <CiHeart className='heart' />
+          </Link>
+          <Link to={"/cart"}>
+            <CiShoppingCart className='cart' />
+          </Link>
         </div>
       </div>
       <div className='line'></div>
