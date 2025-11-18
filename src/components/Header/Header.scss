@@ -10,6 +10,17 @@
     justify-content: center;
     align-items: center;
     margin: 0 auto;
+    position: relative;
+
+    .language{
+        position: absolute;
+        right: 200px;
+        width: 70px;
+        background-color: black;
+        border: none;
+        color: white;
+        outline: none;
+    }
 }
 
 .black-header a {
