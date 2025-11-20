@@ -12,7 +12,7 @@
     margin: 0 auto;
     position: relative;
 
-    .language{
+    .language {
         position: absolute;
         right: 200px;
         width: 70px;
@@ -36,7 +36,7 @@
     position: relative;
     margin: 0 auto;
 
-    a{
+    a {
         color: black;
     }
 
@@ -44,7 +44,7 @@
         font-family: Poppins;
         font-size: 30px;
 
-        a{
+        a {
             text-decoration: none;
             color: black;
         }
@@ -92,6 +92,27 @@
     .heart {
         font-size: 25px;
         margin-top: 7px;
+    }
+
+    .wish-count {
+        width: 20px;
+        height: 20px;
+        position: relative;
+        
+        .count {
+            position: absolute;
+            right: -8px;
+            top: 5px;
+            background-color: red;
+            color: white;
+            width: 15px;
+            height: 15px;
+            border-radius: 50px;
+            font-size: 13px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
     }
 }
 

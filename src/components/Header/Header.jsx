@@ -5,9 +5,11 @@ import { CiSearch } from "react-icons/ci";
 import { CiHeart } from "react-icons/ci";
 import { CiShoppingCart } from "react-icons/ci";
 import { useTranslation } from 'react-i18next';
+import { useSelector } from 'react-redux';
 
 function Header() {
   const { t, i18n } = useTranslation()
+  const { list } = useSelector((state) => state.wishlist)
 
   function change(event) {
     let lng = event.target.value;
@@ -38,9 +40,12 @@ function Header() {
         <div className='header-right'>
           <input type="text" placeholder='What are you looking for?' />
           <CiSearch className='lupa' />
-          <Link to={"/wishes"}>
-            <CiHeart className='heart' />
-          </Link>
+          <div className='wish-count'>
+            <Link to={"/wishes"}>
+              <CiHeart className='heart' />
+              <div className='count'>{list.length}</div>
+            </Link>
+          </div>
           <Link to={"/cart"}>
             <CiShoppingCart className='cart' />
           </Link>

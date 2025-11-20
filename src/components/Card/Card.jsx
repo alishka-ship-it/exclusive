@@ -5,7 +5,8 @@ import star from "../../assets/svg/star.svg"
 import { FaHeart } from "react-icons/fa";
 import { IoEyeOutline } from "react-icons/io5";
 import { useDispatch, useSelector } from 'react-redux';
-import { addWish } from '../../redux/slice/wishSlice';
+import { addWish, deleteWish } from '../../redux/slice/wishSlice';
+import { addCart } from '../../redux/slice/cartSlice';
 
 function Card({ data }) {
   const { list } = useSelector((state) => state.wishlist)
@@ -18,9 +19,6 @@ function Card({ data }) {
 
   const isLiked = list.some((x) => x.id == data.id)
 
-  console.log(isLiked);
-
-
   return (
     <div className='card'>
       <div className='cardImg'>
@@ -28,10 +26,10 @@ function Card({ data }) {
         <div className='discount'>-{data.discountPercentage}%</div>
         <div className='icons'>
           {
-            isLiked ? <FaHeart className='heart-red' /> : <FaHeart onClick={() => dispatch(addWish(data))} className='heart' />
+            isLiked ? <FaHeart onClick={() => dispatch(deleteWish(data.id))} className='heart-red' /> : <FaHeart onClick={() => dispatch(addWish(data))} className='heart' />
           }
           <IoEyeOutline className='eye' /></div>
-        <button className='cardBtn'>Add To Cart</button>
+        <button onClick={() => dispatch(addCart(data))} className='cardBtn'>Add To Cart</button>
       </div>
       <div className='cardTxt'>
         <h1>{data.title}</h1>
