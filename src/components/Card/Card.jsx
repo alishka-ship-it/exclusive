@@ -1,6 +1,6 @@
 import React from 'react'
 import joystick from "../../assets/image/joystick.png"
-import "./card.scss"
+import "./Card.scss"
 import star from "../../assets/svg/star.svg"
 import { FaHeart } from "react-icons/fa";
 import { IoEyeOutline } from "react-icons/io5";

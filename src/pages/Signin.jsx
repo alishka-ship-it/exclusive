@@ -1,6 +1,9 @@
 import React from 'react'
 import shopping from "../assets/image/shopping.png"
 import { Link } from 'react-router-dom'
+import { auth } from '../firebase'
+import { signInWithEmailAndPassword } from 'firebase/auth'
+
 
 function Signin() {
     return (

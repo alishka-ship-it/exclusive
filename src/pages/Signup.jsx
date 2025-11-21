@@ -3,6 +3,7 @@ import shopping from "../assets/image/shopping.png"
 import { Link } from 'react-router-dom'
 import { auth } from '../firebase'
 import { createUserWithEmailAndPassword } from 'firebase/auth'
+import { toast } from 'react-toastify'
 
 function Signup() {
     const [login, setLogin] = useState("")
@@ -10,11 +11,15 @@ function Signup() {
     async function createUser() {
         try {
             const res = await createUserWithEmailAndPassword(auth, login, password)
-            console.log(res);
             
+            if(res) {
+                toast.success("User Was Created")
+            }
+            
+            console.log(res);
         } catch (error) {
             console.log(error);
-            
+            toast.error(error.message)
         }
     }
     return (
